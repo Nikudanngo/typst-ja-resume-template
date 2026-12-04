@@ -19,7 +19,11 @@ Typst CLI では、入力例付きのプロジェクトを次のコマンドで�
 
 ```bash
 typst init @preview/cv-nikudanngo:0.1.0 my-resume
+cd my-resume
+typst compile main.typ
 ```
+
+`main.pdf` が生成されます。Typst Universe 版には日本語フォントが同梱されていないため、日本語が欠ける場合は [Noto Serif JP](https://fonts.google.com/noto/specimen/Noto+Serif+JP) などをインストールしてください。
 
 Web アプリで使う場合は、Typst Universe のページで **Create project in app** を選んでください。
 
