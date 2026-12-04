@@ -35,6 +35,10 @@ Web アプリで使う場合は、Typst Universe のページで **Create projec
 
 インポートした `履歴書` は `#show: 履歴書.with(...)` で適用できます。引数の例は [Typst Universe の使い方](https://typst.app/universe/package/cv-nikudanngo/) を参照してください。
 
+### 証明写真を入れる
+
+Typst Universe 版の `0.1.0` で証明写真を入れる場合は、`photo.png` を `main.typ` と同じフォルダに置き、`履歴書.with(...)` の中で `写真: path("photo.png"),` と指定してください（Typst 0.15 以降）。公開サンプルの `写真: "photo.png",` のままだと、パッケージ側のフォルダを探すため画像が見つかりません。
+
 ## このリポジトリをクローンして使う
 
 1. `main.typ` を編集する（氏名・住所・学歴・職歴など）
