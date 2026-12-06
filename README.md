@@ -37,7 +37,7 @@ Web アプリで使う場合は、Typst Universe のページで **Create projec
 
 ### 証明写真を入れる
 
-Typst Universe 版の `0.1.0` で証明写真を入れる場合は、`photo.png` を `main.typ` と同じフォルダに置き、`履歴書.with(...)` の中で `写真: path("photo.png"),` と指定してください（Typst 0.15 以降）。公開サンプルの `写真: "photo.png",` のままだと、パッケージ側のフォルダを探すため画像が見つかりません。
+Typst Universe 版の `0.1.0` で証明写真を入れる場合は、`photo.png` を `main.typ` と同じフォルダに置き、`履歴書.with(...)` の中で `写真: read("photo.png", encoding: none),` と指定してください。公開サンプルの `写真: "photo.png",` のままだと、パッケージ側のフォルダを探すため画像が見つかりません。
 
 ## このリポジトリをクローンして使う
 
